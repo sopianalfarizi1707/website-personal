@@ -1,0 +1,344 @@
+/* RESET */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #2a2a2a 100%);
+    color: #ffffff;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* NAVIGASI */
+nav {
+    background: rgba(15, 15, 15, 0.95);
+    backdrop-filter: blur(20px);
+    padding: 1.2rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+}
+
+nav a {
+    color: #e0e0e0;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+    padding: 12px 24px;
+    border-radius: 50px;
+    transition: 0.3s;
+    text-transform: uppercase;
+}
+
+nav a:hover,
+nav a.active {
+    color: #ffffff;
+    background: rgba(255,255,255,0.15);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(255,255,255,0.1);
+}
+
+/* HERO */
+.karya-hero {
+    padding: 25px 20px 20px;
+    text-align: center;
+    background: radial-gradient(circle at center,
+        rgba(255,255,255,0.05) 0%, transparent 70%);
+}
+
+.about-text h1 {
+    font-size: 56px;
+    font-weight: 800;
+    background: linear-gradient(135deg, #ffffff 0%, #e0e0e0 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #b5b5b5;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1400px;
+    margin: auto;
+    padding: 0 2rem;
+}
+
+/* GRID BUKU */
+.books-grid {
+    padding: 70px 0 100px;
+}
+
+.books-grid .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+/* CARD */
+.book-card {
+    background: rgba(25, 25, 25, 0.85);
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.08);
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.book-card:hover {
+    transform: translateY(-8px);
+}
+
+/* COVER */
+.book-cover {
+    height: 630px;
+    position: relative;
+}
+
+.book-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* OVERLAY */
+.book-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,0.7));
+    opacity: 0;
+    transition: 0.3s;
+    display: flex;
+    align-items: flex-end;
+    padding: 20px;
+}
+
+.book-card:hover .book-overlay {
+    opacity: 1;
+}
+
+/* BUTTON */
+.book-actions {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+
+.btn-preview,
+.btn-read {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 14px;
+    text-align: center;
+}
+
+.btn-preview {
+    background: rgba(255,255,255,0.2);
+    color: white;
+}
+
+.btn-read {
+    background: white;
+    color: black;
+}
+
+/* INFO */
+.book-info {
+    padding: 20px;
+}
+
+.book-info h3 {
+    margin-bottom: 10px;
+}
+
+.book-synopsis {
+    color: #ccc;
+    font-size: 14px;
+}
+
+.book-author {
+    margin-top: 10px;
+    color: #999;
+}
+
+/* =============================
+   HALAMAN KUTIPAN
+============================= */
+
+.quote-section {
+    padding: 35px 20px;
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+}
+
+.quote-section h1 {
+    font-size: 50px;
+    font-weight: 800;
+    background: linear-gradient(135deg, #ffffff, #dcdcdc);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.quote-subtitle {
+    color: #c3c3c3;
+    margin-top: 10px;
+    margin-bottom: 50px;
+}
+
+.quote-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.quote-card {
+    padding: 30px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.08);
+    transition: 0.3s;
+}
+
+.quote-card:hover {
+    transform: translateY(-6px);
+    background: rgba(255,255,255,0.08);
+}
+
+.quote-text {
+    font-size: 17px;
+    color: #e8e8e8;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+/* responsive */
+@media (max-width: 700px) {
+    .quote-section h1 {
+        font-size: 38px;
+    }
+}
+/* ================================
+   HALAMAN PROFIL / ABOUT PAGE
+================================ */
+
+/* Container besar */
+.profile {
+    max-width: 1300px;
+    margin: 100px auto;
+    padding: 50px;
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 30px;
+    backdrop-filter: blur(20px);
+}
+
+/* FOTO */
+.profile-img {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-img img {
+    width: 350px;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 2px solid rgba(255,255,255,0.15);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+    transition: 0.4s;
+}
+
+.profile-img img:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+}
+
+/* TEKS KANAN */
+.profile-content {
+    flex: 1.2;
+}
+
+/* Label kecil */
+.profile-content span {
+    color: #9e9e9e;
+    letter-spacing: 2px;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+/* Judul */
+.profile-content h1 {
+    font-size: 52px;
+    font-weight: 800;
+    margin: 10px 0 20px;
+    line-height: 1.1;
+    background: linear-gradient(135deg, #ffffff, #d6d6d6);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Paragraf */
+.profile-content p {
+    font-size: 17px;
+    color: #d4d4d4;
+    max-width: 700px;
+    margin-bottom: 30px;
+}
+
+/* INFO GRID */
+.profile-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px 40px;
+    margin-top: 20px;
+}
+
+.profile-info div span {
+    font-size: 13px;
+    color: #a5a5a5;
+    letter-spacing: 1px;
+}
+
+.profile-info div p {
+    margin-top: 5px;
+    font-size: 16px;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .profile {
+        flex-direction: column;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .profile-img img {
+        width: 270px;
+        height: 330px;
+    }
+
+    .profile-info {
+        grid-template-columns: 1fr;
+    }
+}

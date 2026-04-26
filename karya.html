@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karya Saya</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="index.html">Tentang</a>
+        <a href="karya.html" class="active">Karya</a>
+        <a href="kutipan.html">Kutipan</a>
+    </nav>
+</header>
+
+<section class="karya-hero">
+    <div class="container">
+        <h1>Karya Buku Saya</h1>
+        <p class="subtitle">Koleksi buku digital yang siap kamu baca</p>
+    </div>
+</section>
+
+<section class="books-grid">
+    <div class="container">
+        <!-- Buku 1 -->
+        <div class="book-card">
+            <div class="book-cover">
+                <img src="img/karya_1.jpeg" alt="Hadiah Pertama dan Terakhir">
+                <div class="book-overlay">
+                    <div class="book-actions">
+                        <a href="#" class="btn-preview">Preview</a>
+                        <a href="#" class="btn-read">Baca Sekarang</a>
+                    </div>
+                </div>
+            </div>
+            <div class="book-info">
+                <h3>Hadiah Pertama dan Terakhir</h3>
+                <p class="book-synopsis">
+                    Buku ini aku persembahkan untuk seseorang yang tanpa ia sadari telah mengajarkan kepadaku apa arti pulang. Bukan lewat kata-kata besar, bukan lewat momen megah, tapi melalui kehadirannya yang sederhana dan caranya membuat dunia terasa lebih ringan untuk dijalani. Di usianya yang ke-17 tahun, aku ingin ia tahu bahwa setiap halaman di buku ini adalah jejak kecil dari rasa terima kasih yang tidak pernah sempat kuucapkan dengan suara. Semoga tulisan-tulisan ini menjadi pengingat bahwa kehadirannya pernah—dan masih—menjadi tempat di mana hatiku belajar menemukan arah. Dan jika kelak ia membacanya, aku berharap dia tahu bahwa dirinya sangat berharga.
+                </p>
+                <div class="book-footer">
+                    <span class="book-author">Pria Pengagum Semesta</span>
+                   
+                </div>
+            </div>
+        </div>
+
+        <!-- Buku 2 -->
+        <div class="book-card">
+            <div class="book-cover">
+                <img src="img/karya_2.png" alt="Ombak yang Tak Pernah Ingin Kau Lihat Lagi">
+                <div class="book-overlay">
+                    <div class="book-actions">
+                        <a href="#" class="btn-preview">Preview</a>
+                        <a href="#" class="btn-read">Baca Sekarang</a>
+                    </div>
+                </div>
+            </div>
+            <div class="book-info">
+                <h3>Ombak yang Tak Pernah Ingin Kau Lihat Lagi</h3>
+                <p class="book-synopsis">
+                    Ini adalah kisah seorang yang sedang tumbuh, tersandung, lalu belajar berdiri kembali. Cerita bermula dari pertemuan sederhana yang perlahan menjelma menjadi ruang aman bagi dua manusia yang sama-sama belajar memahami dunia. Namun seiring waktu berjalan, hubungan itu retak, meninggalkan jarak yang tidak hanya memisahkan tubuh, tetapi juga hati.
+                </p>
+                <div class="book-footer">
+                    <span class="book-author">Pria Pengagum Semesta</span>
+                   
+                </div>
+            </div>
+        </div>
+
+        <!-- Buku 3 -->
+        <div class="book-card">
+            <div class="book-cover">
+                <img src="img/karya_3.png" alt="Kisah yang Menjadi Aku">
+                <div class="book-overlay">
+                    <div class="book-actions">
+                        <a href="#" class="btn-preview">Coming Soon</a>
+                     
+                    </div>
+                </div>
+            </div>
+            <div class="book-info">
+                <h3>Kisah yang Menjadi Aku</h3>
+                <p class="book-synopsis">
+                    Ada beberapa fase yang akan dijalani oleh manusia. Fase riang ketika dunia terasa luas dan langkah kita masih ringan. Lalu datang kehilangan, yang diam-diam mengajarkan bahwa tidak semua yang kita genggam ditakdirkan untuk tinggal. Setelah itu hadir kekosongan—ruang sunyi yang sering menakutkan, namun sebenarnya memberi waktu bagi hati untuk bernapas. Dan pada akhirnya, tanpa kita sadari, muncul setitik cahaya. Kecil, nyaris tak terlihat, tetapi cukup untuk memberi harapan bahwa hidup selalu punya cara untuk mempertemukan kita dengan hal-hal yang layak diperjuangkan kembali.
+                </p>
+                <div class="book-footer">
+                    <span class="book-author">Pria Pengagum Semesta</span>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+document.querySelectorAll('.btn-preview, .btn-read, .btn-read-mobile').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        alert('📖 Buku digital akan segera tersedia!');
+    });
+});
+</script>
+
+</body>
+</html>
